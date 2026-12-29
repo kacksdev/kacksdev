@@ -40,31 +40,14 @@
       </picture>
     </td>
     <td>
-      <strong><a href="https://github.com/kacksdev/browndust2-ptbr">BROWN DUST 2 PT-BR / PC</a></strong><br />
-      <code>v0.1.1 beta</code>&nbsp;&nbsp;<code>CLIENTE 2.32.10</code><br /><br />
-      <strong>223.743</strong> entradas efetivas, <strong>24.873</strong> com tratamento editorial explícito, <strong>293</strong> títulos musicais preservados e zero falha estrutural detectada. Instalador gráfico único validado em cliente limpo, com detecção automática e manual, progresso, verificação, reparo, atualização, remoção e rollback.<br /><br />
+      <strong><a href="https://github.com/kacksdev/browndust2-ptbr">BROWN DUST 2 PT-BR / PC E ANDROID</a></strong><br />
+      <code>WINDOWS</code>&nbsp;&nbsp;<code>ANDROID</code>&nbsp;&nbsp;<code>PT-BR</code><br /><br />
+      Tradução comunitária de menus, diálogos, histórias, itens e descrições, com aplicativo próprio para instalar e atualizar. Verificação, reparo, remoção e recuperação com backups. Guia ilustrado para configurar o acesso no Android.<br /><br />
       <a href="https://github.com/kacksdev/browndust2-ptbr"><strong>VER O PROJETO →</strong></a>
     </td>
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td width="145" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/arknights-icon-dark.png" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/arknights-icon-light.png" />
-        <img src="./assets/arknights-icon-light.png" alt="Ícone monocromático do projeto Arknights PT-BR" width="105" />
-      </picture>
-    </td>
-    <td>
-      <strong><a href="https://github.com/kacksdev/arknights-ptbr">ARKNIGHTS PT-BR / PC + ANDROID</a></strong><br />
-      <code>v0.0.1-dev</code><br /><br />
-      Projeto em preparação. A implementação começará no PC para confirmar formatos, atualização e reversibilidade; a adaptação para Android virá depois. Nenhum catálogo foi extraído e nenhuma tradução foi produzida ainda.<br /><br />
-      <a href="https://github.com/kacksdev/arknights-ptbr"><strong>ACOMPANHAR A PREPARAÇÃO →</strong></a>
-    </td>
-  </tr>
-</table>
 
 > Cada cartão informa o estado real do respectivo projeto. Builds disponíveis são publicadas exclusivamente em Releases. O botão `Code → Download ZIP` baixa o conteúdo do repositório e não substitui o arquivo indicado em uma Release.
 
